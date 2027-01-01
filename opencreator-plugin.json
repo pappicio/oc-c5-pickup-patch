@@ -1,0 +1,30 @@
+{
+  "id": "oc-c5-pickup-patch",
+  "name": "C5 Pickup Patch",
+  "version": "1.0.0",
+  "description": "Homing before a print: when X and Y are already homed, no head is on the carriage and all four are docked, C5_HOME_FOR_PRINT homes only Z instead of X, Y and Z again. In every other case OpenCreator's own homing runs. Head pickup is OpenCreator's own, not changed.",
+  "author": "pappicio",
+  "homepage": "https://github.com/pappicio/oc-c5-pickup-patch",
+  "install_on": "printer",
+  "requires": {
+    "models": [
+      "Creator5",
+      "Creator5Pro"
+    ],
+    "modes": [
+      "soc",
+      "sbc"
+    ]
+  },
+  "klippy_extras": [
+    "oc_c5_pickup_patch.py"
+  ],
+  "klipper_config": "config/oc_c5_pickup_patch.cfg",
+  "restart": [
+    "klipper"
+  ],
+  "scripts": {
+    "install": "install.sh",
+    "update": "update.sh"
+  }
+}
