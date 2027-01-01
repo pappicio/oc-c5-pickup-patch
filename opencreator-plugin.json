@@ -1,7 +1,7 @@
 {
   "id": "oc-c5-pickup-patch",
   "name": "C5 Pickup Patch",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Homing before a print: when X and Y are already homed, no head is on the carriage and all four are docked, C5_HOME_FOR_PRINT homes only Z instead of X, Y and Z again. In every other case OpenCreator's own homing runs. Head pickup is OpenCreator's own, not changed.",
   "author": "pappicio",
   "homepage": "https://github.com/pappicio/oc-c5-pickup-patch",

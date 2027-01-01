@@ -38,7 +38,7 @@ Needs the `creator5_toolchanger` object of OpenCreator's Klipper.
 
 - `oc-plugin` links `oc_c5_pickup_patch.py` into Klipper, and puts the link back at every start.
 - Its section `[oc_c5_pickup_patch]` is in `config/oc_c5_pickup_patch.cfg`, linked into the Klipper config: nothing is written in `printer.cfg` or `my-printer.cfg`.
-- If the old plugin `c5-patches` is there, it says how to replace it: `oc-plugin update c5-patches` installs the three new plugins in its place and removes it.
+- If the old plugin `c5-patches` is there, it is removed. It had three patches together: the other two are installed as plugins of their own first, so that none is lost.
 - Restarts Klipper.
 
 Disabling or removing the plugin takes all of it away, and the printer works as before.
